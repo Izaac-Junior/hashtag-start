@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: HashTag
+Version: 1.0.0
+Author: Card Maker Team
+License: MIT
+Keywords: tcg,card,generator,image,pillow
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3.14
+Requires-Python: >=3.13
+Requires-Dist: Pillow>=12.1.0
+Requires-Dist: python-dotenv>=1.0.0
+Provides-Extra: dev
+Requires-Dist: pytest>=9.0.2; extra == "dev"
+Requires-Dist: pytest-cov>=7.0.0; extra == "dev"

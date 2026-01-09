@@ -1,0 +1,6 @@
+Pillow>=12.1.0
+python-dotenv>=1.0.0
+
+[dev]
+pytest>=9.0.2
+pytest-cov>=7.0.0

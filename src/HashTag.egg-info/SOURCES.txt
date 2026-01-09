@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/HashTag.egg-info/PKG-INFO
+src/HashTag.egg-info/SOURCES.txt
+src/HashTag.egg-info/dependency_links.txt
+src/HashTag.egg-info/entry_points.txt
+src/HashTag.egg-info/requires.txt
+src/HashTag.egg-info/top_level.txt
